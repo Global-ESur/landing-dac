@@ -35,6 +35,7 @@ const translations = {
         title: "Apoyá a los creadores argentinos y extranjeros", // Added "y extranjeros"
         description: "Cada licencia asegura que los directores reciban la compensación justa por su trabajo.",
         linkText: "Ver acuerdos internacionales",
+        repertoireButton: "REPERTORIO AUDIOVISUAL ONLINE",
       },
       card3: {
         title: "Evitá sanciones por uso indebido",
@@ -170,6 +171,7 @@ const translations = {
         title: "Support Argentine and foreign creators", // Added "and foreign"
         description: "Each license ensures directors receive fair compensation for their work.",
         linkText: "See international agreements",
+        repertoireButton: "AUDIOVISUAL REPERTOIRE ONLINE",
       },
       card3: {
         title: "Avoid penalties for improper use",
@@ -305,6 +307,7 @@ const translations = {
         title: "Apoie os criadores argentinos e estrangeiros", // Added "e estrangeiros"
         description: "Cada licença garante que os diretores recebam compensação justa pelo seu trabalho.",
         linkText: "Ver acordos internacionais",
+        repertoireButton: "REPERTÓRIO AUDIOVISUAL ONLINE",
       },
       card3: {
         title: "Evite sanções por uso indevido",
@@ -575,26 +578,35 @@ export default function IPArteLanding() {
               </CardContent>
             </Card>
 
-            <a
-              href="https://dac.org.ar/es/gestion-internacional"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="block"
-            >
-              <Card className="border-2 hover:border-brand-secondary transition-all hover:shadow-lg group cursor-pointer h-full">
-                <CardContent className="p-8">
-                  <div className="w-14 h-14 bg-brand-secondary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
-                    <Users className="h-7 w-7 text-brand-secondary" />
-                  </div>
-                  <h3 className="text-xl font-bold text-foreground mb-3">{t.benefits.card2.title}</h3>
-                  <p className="text-muted-foreground leading-relaxed mb-4">{t.benefits.card2.description}</p>
-                  <span className="inline-flex items-center gap-1 text-brand-secondary font-semibold text-base group-hover:gap-2 transition-all">
-                    {t.benefits.card2.linkText}
-                    <ChevronRight className="h-4 w-4" />
-                  </span>
-                </CardContent>
-              </Card>
-            </a>
+            <Card className="border-2 hover:border-brand-secondary transition-all hover:shadow-lg group h-full">
+              <CardContent className="p-8">
+                <div className="w-14 h-14 bg-brand-secondary/10 rounded-2xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                  <Users className="h-7 w-7 text-brand-secondary" />
+                </div>
+                <h3 className="text-xl font-bold text-foreground mb-3">{t.benefits.card2.title}</h3>
+                <p className="text-muted-foreground leading-relaxed mb-4">{t.benefits.card2.description}</p>
+                <a
+                  href="https://dac.org.ar/es/gestion-internacional"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-1 text-brand-secondary font-semibold text-base hover:gap-2 transition-all"
+                >
+                  {t.benefits.card2.linkText}
+                  <ChevronRight className="h-4 w-4" />
+                </a>
+                <div className="mt-6">
+                  <Button
+                    className="bg-brand-secondary text-white hover:bg-brand-secondary/90 font-semibold px-6 py-5 rounded-full shadow-md hover:shadow-lg transition-all"
+                    asChild
+                  >
+                    <a href="https://dac.org.ar/es/repertorio" target="_blank" rel="noopener noreferrer">
+                      {t.benefits.card2.repertoireButton}
+                      <ChevronRight className="ml-1 h-4 w-4" />
+                    </a>
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
 
             <Card className="border-2 hover:border-brand-primary transition-all hover:shadow-lg group">
               <CardContent className="p-8">
